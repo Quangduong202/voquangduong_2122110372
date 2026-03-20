@@ -1,0 +1,6 @@
+@connetdb_HostAddress = http://localhost:5291
+
+GET {{connetdb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
